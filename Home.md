@@ -6,3 +6,4 @@ Welcome to the GitHubTest wiki!
 
     var = "hello";
 
+[Baidu](http://www.baidu.com/)
